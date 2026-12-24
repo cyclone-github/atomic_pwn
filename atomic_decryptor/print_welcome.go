@@ -8,7 +8,7 @@ import (
 
 // version func
 func versionFunc() {
-	fmt.Fprintln(os.Stderr, "Cyclone's Atomic Vault Decryptor v0.2.3; 2025-01-13\nhttps://github.com/cyclone-github/atomic_pwn\n")
+	fmt.Fprint(os.Stderr, "Cyclone's Atomic Vault Decryptor v0.2.3; 2025-01-13\nhttps://github.com/cyclone-github/atomic_pwn\n\n")
 }
 
 // help func

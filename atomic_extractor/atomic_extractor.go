@@ -47,7 +47,7 @@ func clearScreen() {
 
 // version func
 func versionFunc() {
-	fmt.Fprintln(os.Stderr, "Cyclone's Atomic Vault Extractor v0.1.1-2025-02-05\nhttps://github.com/cyclone-github/atomic_pwn\n")
+	fmt.Fprint(os.Stderr, "Cyclone's Atomic Vault Extractor v0.1.1-2025-02-05\nhttps://github.com/cyclone-github/atomic_pwn\n\n")
 }
 
 // help func
